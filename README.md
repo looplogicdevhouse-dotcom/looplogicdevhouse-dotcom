@@ -1,32 +1,55 @@
-# LoopLogic DevHouse 🚀
-> **Ingeniería de Software con Lógica Impecable.** > Somos una SAS dedicada a transformar procesos complejos en soluciones digitales eficientes y escalables.
+<div align="center">
+  <img src="https://raw.githubusercontent.com/looplogicdevhouse-dotcom/looplogicdevhouse-dotcom/main/banner.png" alt="LoopLogic Banner" width="100%">
+  
+  # LoopLogic DevHouse SAS
+  ### *Ingeniería de Software & Soluciones Inteligentes*
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](TU_LINK_DE_LINKEDIN)
+  [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573025922818)
+  [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:looplogicdevhouse@gmail.com)
+</div>
 
 ---
 
-### 🛠️ Core Stack
-Contamos con especialización técnica en entornos modernos para garantizar robustez y velocidad:
+### 🚀 Sobre Nosotros
+En **LoopLogic DevHouse**, transformamos la complejidad en eficiencia. Somos una software house especializada en el ciclo de vida completo del desarrollo, desde la arquitectura de datos hasta la experiencia de usuario final. Nuestro enfoque se centra en crear soluciones que no solo funcionen, sino que escalen.
 
-| Backend | Mobile & Frontend | Database & DevOps |
-| :--- | :--- | :--- |
-| ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) | ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) |
-| ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) | ![React](https://img.shields.io/badge/React-202327?style=flat-square&logo=react&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-
----
-
-### 🏗️ Proyectos & Soluciones
-En **LoopLogic**, nos enfocamos en productos que generan impacto inmediato:
-- **Sistemas POS & Retail:** Optimización de inventarios y facturación legal.
-- **Arquitectura de Microservicios:** Escalabilidad para negocios en crecimiento.
-- **Gestión de Datos:** Estructuras seguras y consultas de alto rendimiento.
+### 🛠️ Especialidades & Servicios
+* **🤖 Inteligencia Artificial & Automatización:** Implementación de flujos de trabajo autónomos y modelos aplicados a procesos de negocio.
+* **📦 Gestión de Inventarios & CRMs:** Desarrollo de sistemas POS y plataformas de gestión a medida para optimizar la cadena de suministro.
+* **📊 Big Data:** Procesamiento y análisis de grandes volúmenes de datos para la toma de decisiones estratégicas.
+* **💻 Web & Mobile:** Desde Landing Pages de alta conversión hasta aplicaciones móviles nativas y cross-platform.
 
 ---
 
-### 🌐 Conecta con Nosotros
-Si buscas un aliado tecnológico que priorice la calidad del código y la lógica de negocio, hablemos.
+### 🧬 Tech Stack
 
-- 📧 **Email:** [contacto@looplogicdevhouse.com](mailto:tu-email@ejemplo.com)
-- 💼 **LinkedIn:** [LoopLogic DevHouse](tu-link-a-linkedin)
-- 🌍 **Web:** [looplogicdevhouse.com](https://looplogicdevhouse.com)
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Lenguajes** | `Python` `Java` `PHP` `Node.js` |
+| **Mobile** | `Flutter` `React Native` |
+| **Frontend** | `React` `Next.js` `TailwindCSS` |
+| **Databases** | `MySQL` `PostgreSQL` `MongoDB` |
+| **DevOps & Cloud** | `Docker` `AWS` `CI/CD Pipelines` |
 
 ---
-<p align="right"><i>"Lógica que impulsa el futuro."</i></p>
+
+### 📈 Proyectos Destacados
+* **Sistemas POS de alto rendimiento:** Arquitecturas offline-first con sincronización en la nube.
+* **Ecosistemas CRM:** Personalización total para gestión de clientes y ventas.
+* **Landing Pages Optimizadas:** Enfoque en SEO y velocidad de carga ultra-rápida.
+
+---
+
+### 📞 Contacto Corporativo
+¿Tienes un proyecto en mente? Hablemos de cómo la lógica puede impulsar tu negocio.
+
+- **📞 Teléfono:** [+57 302 592 2818](https://wa.me/573025922818)
+- **📧 Email:** [looplogicdevhouse@gmail.com](mailto:looplogicdevhouse@gmail.com)
+- **📍 Ubicación:** Colombia (Servicios Globales)
+
+---
+<p align="center">
+  <b>LoopLogic DevHouse SAS</b> - 2026<br>
+  <i>"Donde la lógica se encuentra con la innovación."</i>
+</p>
