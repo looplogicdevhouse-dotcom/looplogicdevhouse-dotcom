@@ -1,9 +1,18 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/looplogicdevhouse-dotcom/looplogicdevhouse-dotcom/main/banner.png" alt="LoopLogic Banner" width="100%">
-  
-  # LoopLogic DevHouse SAS
-  ### *Ingeniería de Software & Soluciones Inteligentes*
-  
+  <table style="border: none; border-collapse: collapse;">
+    <tr style="border: none;">
+      <td style="border: none; padding: 10px; vertical-align: middle;">
+        <img src="devhouse.jpeg" alt="LoopLogic DevHouse Logo" width="120" />
+      </td>
+      <td style="border: none; padding: 10px; vertical-align: middle; text-align: left;">
+        <h1 style="border: none; margin: 0;">LoopLogic DevHouse SAS</h1>
+        <p style="font-style: italic; margin: 0; color: #555;">Ingeniería de Software & Soluciones Inteligentes</p>
+      </td>
+    </tr>
+  </table>
+
+  <br>
+
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](TU_LINK_DE_LINKEDIN)
   [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/573025922818)
   [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:looplogicdevhouse@gmail.com)
